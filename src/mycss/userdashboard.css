@@ -1,0 +1,123 @@
+/* Full page center */
+
+.dashboard-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+       background: radial-gradient(circle at center,
+      #6c7bff 0%,
+      #3f46d5 40%,
+      #1b1f70 100%
+  );
+  font-family: "Inter", sans-serif;
+}
+
+/* Main card */
+.dashboard-card {
+  width: 380px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Profile Header */
+.profile-header {
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #6b73ff, #000dff);
+  margin: 0 auto;
+  border-radius: 50%;
+  color: white;
+  font-size: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-header h2 {
+  margin: 10px 0 5px 0;
+  font-size: 24px;
+  color: #1a1a1a;
+}
+
+.profile-header .email {
+  color: #555;
+  font-size: 15px;
+}
+
+/* Info Card */
+.info-box {
+  background: #f7f8ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border-left: 4px solid #4a6cf7;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 3px;
+  border-bottom: 1px solid #e2e4ff;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #444;
+}
+
+.value {
+  font-weight: 500;
+  color: #222;
+}
+
+/* Buttons */
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff4747;
+  border: none;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff2d2d;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4a6cf7;
+  border: none;
+  border-radius: 10px;
+}
+
+.login-btn a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
